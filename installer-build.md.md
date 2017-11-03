@@ -10,6 +10,9 @@ From [docker-zcs-dev-machine](https://github.com/Zimbra/docker-zcs-dev-machine),
     umask 0022
     git clone git@github.com:Zimbra/zm-build.git
     cd zm-build
+
+Check out the branch that you are building.  For example:
+
     git checkout -b feature/zimbra-863 origin/feature/zimbra-863
 
 Drop in a `config.build` file; e.g.:
