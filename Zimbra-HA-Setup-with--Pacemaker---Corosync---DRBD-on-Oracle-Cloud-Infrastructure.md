@@ -499,8 +499,8 @@ Add below script in `/usr/lib/ocf/resource.d/heartbeat/IPaddr2` after 63rd line 
 ``` bash
 #### OCI vNIC variables
 server="`hostname -s`"
-node1vnic="ocid1.vnic.oc1.iad.abuwcljsxqlal7dtdw7fpg4phkbfypdjax344ful26hjbjbeaswvzvn6tkua"
-node2vnic="ocid1.vnic.oc1.iad.abuwcljs6ujaeozcwhs5o6runb65m52astreb2tlzukv2m7pq7rxmwhg2xda"
+node1vnic="xxxxxxxxxxxxxxxxxxx"
+node2vnic="xxxxxxxxxxxxxxxxxxx"
 vnicip="10.0.0.200"
 touch /tmp/error.log
 
